@@ -5,3 +5,5 @@ plotly
 extra-streamlit-components
 folium
 streamlit-folium
+reportlab
+
